@@ -63,17 +63,6 @@ Manual install also works: copy `skills/<name>/` into `~/workspace/custom-skills
 
 ---
 
-## 不收錄的東西 / What is NOT included
-
-以下 skill 是個人流程、帳號或排程，**刻意不公開**：
-
-- `makefun`、`flow-ops`、`trigger-ops`、`memory-curator` — 內含個人流程、帳號、排程與路徑。
-- 其他未列出的 skill — 不是不好，是新手第一週用不到；需要時再從原作者 repo 補裝。
-
-Excluded on purpose: personal workflows, accounts and schedules (`makefun`, `flow-ops`, `trigger-ops`, `memory-curator`), and anything a beginner won't need in week one.
-
----
-
 ## 授權 / License
 
 - 本 repo 自寫內容（`skills/spec-first`、`skills/self-correct`、`skills/claim-check`、README）：MIT，見 [LICENSE](LICENSE)。
@@ -119,10 +108,6 @@ bash install.sh
 | Recommended | better-typography | Type scale, spacing and wrapping, measured not preferred |
 | Advanced | better-colors | Palettes, tokens and contrast, measured |
 | Advanced | upskill | Proposes the skills your own history says you need |
-
-### Not included
-
-Personal workflows, accounts and schedules (`makefun`, `flow-ops`, `trigger-ops`, `memory-curator`) are excluded on purpose. The rest are left out because a beginner won't need them in week one — install from the upstream repo when you do.
 
 ### License
 

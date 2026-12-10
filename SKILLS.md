@@ -34,11 +34,3 @@
 `better-*` 同一 repo 還有：`better-accessibility`（無障礙）、`better-layout`（版面）、`better-motion`（動效）、`better-ui`（介面打磨）、`better-writing`（介面文案）。先裝 `better-interface` 當總入口，需要哪一面再補那一個。
 
 The same `jakubkrehel/skills` repo also has `better-accessibility`, `better-layout`, `better-motion`, `better-ui` and `better-writing`. Start with `better-interface` and add one only when you need that aspect.
-
-## 未收錄 / Not included
-
-| Skill | 不收錄原因 Why excluded |
-|---|---|
-| makefun、flow-ops、trigger-ops、memory-curator | 個人流程／帳號／排程，含私人路徑與設定，不適合公開 |
-| afk、break、build-design、explain-interface、interface-review、state-machine、variant | 好用但偏進階／偏特定場景，新手第一週用不到 |
-| better-accessibility、better-layout、better-motion、better-ui、better-writing | 同系列，按需補裝（見上節） |

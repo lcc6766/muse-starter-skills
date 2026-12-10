@@ -45,13 +45,6 @@ Manual install also works: copy `skills/<name>/` into `~/workspace/custom-skills
 
 Full table (purpose / source / license / who it's for): [SKILLS.md](SKILLS.md).
 
-## What is NOT included
-
-Personal workflows, accounts and schedules are excluded on purpose:
-
-- `makefun`, `flow-ops`, `trigger-ops`, `memory-curator` — they contain personal flows, accounts, schedules and paths.
-- Everything else not listed — not bad, just not needed in week one. Install from the upstream repo when you need it.
-
 ## License
 
 - Original content in this repo (`skills/spec-first`, `skills/self-correct`, `skills/claim-check`, READMEs): MIT, see [LICENSE](LICENSE).
