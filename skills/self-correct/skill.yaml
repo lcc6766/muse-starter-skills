@@ -1,0 +1,5 @@
+name: "self-correct"
+title: "自我修正疊代"
+description: "任務失敗或開啟任務時用：不只處理表面錯誤，先創建一套詳細、不容易失敗的規則，擴大檢查面找同類未考慮到的錯誤（環境、邊界、相依、成本、時機），並找能達到更好效果的方法；同類錯誤第二次出現就補規則。與 spec-first 分工：spec-first 管送出前對規章，本規章管失敗與開局建規則。"
+category: "Work and knowledge"
+include_in_prompt: true

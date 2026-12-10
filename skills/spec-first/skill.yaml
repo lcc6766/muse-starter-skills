@@ -1,0 +1,5 @@
+name: "spec-first"
+title: "規章先行"
+description: "寫任何專案、跑任何模型、送出任何東西時用：不能用猜的，先找官方規章與 GitHub 原始碼（參數定義、支援清單、assert、config、fallback 路徑、依賴輪子），再用 GitHub 社群做法優化流程；送出前逐項對照規章規格、確保版本相容，能本地驗的先本地驗。"
+category: "Work and knowledge"
+include_in_prompt: true
