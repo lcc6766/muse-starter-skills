@@ -9,9 +9,9 @@
 
 ## 這是什麼 / What is this
 
-這是一份實戰整理出來的 Muse skill 清單：不是把 28 個 skill 全倒出來，而是挑出新手真正會用到的 12 個，分成必裝、推薦、進階三級。
+這是推薦給 Muse 新手的 12 個 skill，分成必裝、推薦、進階三級。
 
-This is a battle-tested starter pack for Muse: not all 28 skills we installed, but the 12 a beginner will actually use — tiered as Essential / Recommended / Advanced.
+These are 12 skills recommended for new Muse users, tiered as Essential / Recommended / Advanced.
 
 **三條選 skill 的原則 / Three rules behind the picks：**
 
@@ -74,7 +74,7 @@ Manual install also works: copy `skills/<name>/` into `~/workspace/custom-skills
 
 ### What is this
 
-A battle-tested starter pack for Muse: the 12 skills a beginner will actually use, tiered as Essential / Recommended / Advanced — picked from 28 installed skills after a month of daily use.
+A starter pack for Muse: 12 skills recommended for beginners, tiered as Essential / Recommended / Advanced.
 
 ### Three rules behind the picks
 

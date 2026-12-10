@@ -1,12 +1,12 @@
 # Muse Starter Skills
 
-> 12 skills that cover 90% of a beginner's needs. Picked from 28 installed skills after a month of daily use.
+> 12 skills recommended for new Muse users.
 >
 > Bilingual version (Chinese first): [README.md](README.md) ｜ Full table: [SKILLS.md](SKILLS.md)
 
 ## What is this
 
-A battle-tested starter pack for Muse: not all 28 skills we installed, but the 12 a beginner will actually use — tiered as Essential / Recommended / Advanced.
+A starter pack for Muse: 12 skills recommended for beginners, tiered as Essential / Recommended / Advanced.
 
 ## Three rules behind the picks
 
